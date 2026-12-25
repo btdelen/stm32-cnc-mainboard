@@ -1,0 +1,36 @@
+Category,Reference,Value / Part,Qty,Footprint,Notes
+IC & Regulator,U4,STM32F401RETx,1,LQFP-64_10x10mm_P0.5mm,ARM Cortex-M4 MCU (SMD)
+IC & Regulator,U5,LM2575-12BT,1,TO-220-5_Vertical,12V 1A Buck Regulator (THT)
+IC & Regulator,U1,L7805,1,TO-252-3_TabPin2,5V 1.5A Linear Regulator (DPAK SMD)
+IC & Regulator,U2,AMS1117-3.3,1,SOT-223-3_TabPin2,3.3V 1A LDO Regulator (SMD)
+IC & Regulator,U3,USBLC6-2SC6,1,SOT-23-6_Handsoldering,USB ESD Protection (SMD)
+IC & Regulator,U6,TC4427xOA,1,SOIC-8_3.9x4.9mm_P1.27mm,Dual 1.5A MOSFET Driver (SMD)
+MOSFET / Diode / LED,"Q1, Q2, Q3",IRLZ44NS,3,TO-263-2,N-Channel Logic-Level MOSFET (D2PAK SMD)
+MOSFET / Diode / LED,"D2, D3, D4, D5, D6",1N5819W,5,D_SOD-123,40V 1A Schottky Diode (SOD-123 SMD)
+MOSFET / Diode / LED,"D1, D7, D8",LED,3,LED_0805,Indicator LED (SMD)
+Stepper Driver,"A1, A2, A3, A4",X_STEP / Y_STEP / Z_STEP / E_STEP,4,Pololu_Breakout-16_15.2x20.3mm,A4988 / DRV8825 / TMC2208 / TMC2209 (+ 8x 1x8 2.54mm female headers)
+Crystal & Inductor,Y2,Crystal_Small,1,Crystal_HC49-4H_Vertical,8MHz or 25MHz depending on firmware (THT)
+Crystal & Inductor,L1,330uH,1,L_7.3x7.3_H4.5,LM2575 Buck Inductor (SMD)
+Crystal & Inductor,L2,100uH or 120R 100MHz,1,L_0805,Ferrite Bead / Inductor (SMD)
+Resistor,"R4, R5, R13, R15, R16, R17, R18, R23, R26, R27, R39",10K,11,R_0805,SMD
+Resistor,"R19, R20, R24, R25, R37, R38",4.7K,6,R_0805,SMD
+Resistor,"R10, R14, R21, R22",1K,4,R_0805,SMD
+Resistor,"R1, R2, R28",1.5K,3,R_0805,SMD
+Resistor,"R6, R7",10,2,R_0805,SMD
+Resistor,R12,100,1,R_0805,SMD
+Resistor,R29,330,1,R_0805,SMD
+Capacitor,"C7, C8, C9, C10, C13, C14, C20, C23, C24, C25, C31",100nF,11,C_0805,Ceramic SMD
+Capacitor,"C4, C5, C6, C11, C17, C18, C32, C33",10uF,8,C_0805,Ceramic SMD
+Capacitor,"C26, C27, C28, C29, C30, C34, C35",100uF,7,CP_Elec_6.3x7.7,Aluminum Electrolytic SMD (>=35V for 24V rail)
+Capacitor,"C15, C16",22pF,2,C_0805,Crystal Load Capacitor SMD
+Capacitor,C12,1uF,1,C_0805,Ceramic SMD
+Capacitor,C21,4.7uF,1,C_0805,Ceramic SMD
+Connector & Switch,J3,USB_C_Receptacle_USB2.0_16P,1,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB-C 16-Pin (SMD)
+Connector & Switch,J9,DC_IN,1,TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,2-Pin 5.08mm Horizontal Screw Terminal
+Connector & Switch,"J15, J16, J17",OUT3 (FAN/COOLANT) / OUT2 (HOTEND/LASER) / OUT1 (BED/SPINDLE),3,"PhoenixContact_MCV_1,5_2-G-5.08_1x02_P5.08mm_Vertical",2-Pin 5.08mm Vertical Screw Terminal
+Connector & Switch,"J5, J8, J20, J23",motor_out_x / y / z / e,4,JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical,4-Pin 2.50mm JST-EH Vertical
+Connector & Switch,J1,Display / SD Card,1,PinHeader_1x12_P2.54mm_Vertical,1x12 2.54mm Male Pin Header
+Connector & Switch,J2,BL_PROBE / Aux Header,1,PinHeader_1x08_P2.54mm_Vertical,1x08 2.54mm Pin Header
+Connector & Switch,J4,SWD,1,PinSocket_1x04_P2.54mm_Vertical,1x04 2.54mm Female Pin Header
+Connector & Switch,"J10, J11, J12, J13, J14",X_MIN / Y_MIN / Z_MIN / TEMP_1_TH / TEMP_2_TH,5,PinHeader_1x02_P2.54mm_Vertical,1x02 2.54mm Male Pin Header
+Connector & Switch,SW2,SW_Push,1,SW_PUSH_6mm_H5mm,6x6mm H5mm Tactile Push Button (THT)

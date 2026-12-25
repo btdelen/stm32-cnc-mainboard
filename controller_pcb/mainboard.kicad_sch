@@ -38,7 +38,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -201,7 +201,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -446,7 +446,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -863,7 +863,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -1448,7 +1448,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -2340,7 +2340,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -2502,7 +2502,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -2640,7 +2640,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -2789,7 +2789,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -2951,7 +2951,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -3133,7 +3133,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -3258,7 +3258,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -6451,7 +6451,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 5.08 0)
 				(effects
 					(font
@@ -14824,7 +14824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 31.75 83.82 0)
 			(effects
 				(font
@@ -14849,7 +14849,7 @@
 			(uuid "c33046c3-a367-46e2-bbf3-46cc4d865e5f")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C4")
 					(unit 1)
@@ -14893,7 +14893,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 76.2 114.3 0)
 			(effects
 				(font
@@ -14918,7 +14918,7 @@
 			(uuid "c33b48a4-2b6c-473e-b24e-401d10486173")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C6")
 					(unit 1)
@@ -14962,7 +14962,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 210.82 209.55 0)
 			(effects
 				(font
@@ -15053,7 +15053,7 @@
 			(uuid "a3b3a708-753c-4ac3-9cb2-c15b5d5394a5")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR025")
 					(unit 1)
@@ -15118,7 +15118,7 @@
 			(uuid "c98803ec-85c2-48f6-ba5f-5d28abd58ba3")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR036")
 					(unit 1)
@@ -15184,7 +15184,7 @@
 			(uuid "5418d993-2c21-4854-8362-171919cc2625")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR014")
 					(unit 1)
@@ -15250,7 +15250,7 @@
 			(uuid "dd19a93e-68ce-4185-9aed-6c50bfd0a979")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR012")
 					(unit 1)
@@ -15317,7 +15317,7 @@
 			(uuid "4b25b51f-85d8-4701-8535-7a0fb9821e1e")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "D3")
 					(unit 1)
@@ -15382,7 +15382,7 @@
 			(uuid "1b7402d0-5f6f-4c74-9712-dbe0dc5d4bf4")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR02")
 					(unit 1)
@@ -15427,7 +15427,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 34.29 160.02 0)
 			(effects
 				(font
@@ -15452,7 +15452,7 @@
 			(uuid "cbc7d88f-ec11-435d-8e37-b17031ae6132")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J13")
 					(unit 1)
@@ -15597,7 +15597,7 @@
 			(uuid "1598a6e5-7406-48d7-be79-15ed787e096f")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "U5")
 					(unit 1)
@@ -15641,7 +15641,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 31.75 62.23 0)
 			(effects
 				(font
@@ -15666,7 +15666,7 @@
 			(uuid "f7bc39ca-a60e-4f49-a8f7-d0a7c9b62240")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C17")
 					(unit 1)
@@ -15741,7 +15741,7 @@
 			(uuid "1f9834ea-1368-4e87-bec7-9c88c039459c")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "Q3")
 					(unit 1)
@@ -15786,7 +15786,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 179.07 45.72 0)
 			(effects
 				(font
@@ -15817,7 +15817,7 @@
 			(uuid "9a9e8ad4-8a17-4337-b610-caa86a2f684f")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J5")
 					(unit 1)
@@ -15861,7 +15861,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 298.45 129.54 0)
 			(effects
 				(font
@@ -15886,7 +15886,7 @@
 			(uuid "31f65107-ce3e-4b48-aa0b-3e7e3b8934b9")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R18")
 					(unit 1)
@@ -15931,7 +15931,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 165.1 149.86 0)
 			(effects
 				(font
@@ -15956,7 +15956,7 @@
 			(uuid "bf14e48d-8bc1-47bc-adc5-b50a0d31a410")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C14")
 					(unit 1)
@@ -16000,7 +16000,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 200.66 113.03 0)
 			(effects
 				(font
@@ -16025,7 +16025,7 @@
 			(uuid "3f2948a9-7e76-49fa-9755-f80d6e1a76a3")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C11")
 					(unit 1)
@@ -16070,7 +16070,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 109.22 153.67 0)
 			(effects
 				(font
@@ -16095,7 +16095,7 @@
 			(uuid "4dedb06b-c0de-4293-9608-1dfd2ba865cb")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J11")
 					(unit 1)
@@ -16161,7 +16161,7 @@
 			(uuid "32dec6d9-e7f9-4e4d-812d-0f9d47ba8583")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR089")
 					(unit 1)
@@ -16206,7 +16206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 130.81 166.37 0)
 			(effects
 				(font
@@ -16231,7 +16231,7 @@
 			(uuid "ea41109f-81e0-4924-be20-0b3e61734ce4")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R22")
 					(unit 1)
@@ -16273,7 +16273,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 295.91 118.11 0)
 			(effects
 				(font
@@ -16298,7 +16298,7 @@
 			(uuid "d4d17756-8111-4dc8-8b2b-1cffd1857c7e")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R17")
 					(unit 1)
@@ -16342,7 +16342,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 109.22 33.02 0)
 			(effects
 				(font
@@ -16367,7 +16367,7 @@
 			(uuid "8534db1e-1f7c-4506-a642-cd71b58bf784")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C28")
 					(unit 1)
@@ -16433,7 +16433,7 @@
 			(uuid "8b780ee5-4c86-443a-9a33-174bbae6aeb8")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR055")
 					(unit 1)
@@ -16499,7 +16499,7 @@
 			(uuid "9e1594db-99ec-4ef8-bcf1-71915413988f")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR067")
 					(unit 1)
@@ -16569,7 +16569,7 @@
 			(uuid "594de6d1-261b-49d4-9803-d4dd5675d9ee")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "D6")
 					(unit 1)
@@ -16614,7 +16614,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 109.22 167.64 0)
 			(effects
 				(font
@@ -16639,7 +16639,7 @@
 			(uuid "e6146c23-5849-4599-924a-96cca3be6b35")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R21")
 					(unit 1)
@@ -16705,7 +16705,7 @@
 			(uuid "dd1604d3-74d3-49ed-9709-87dd7bf087ce")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR024")
 					(unit 1)
@@ -16750,7 +16750,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 124.46 208.28 0)
 			(effects
 				(font
@@ -16805,7 +16805,7 @@
 			(uuid "60c945d8-0276-4f2d-a203-54ac6e8ed801")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J1")
 					(unit 1)
@@ -16849,7 +16849,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 332.74 49.53 0)
 			(effects
 				(font
@@ -16986,7 +16986,7 @@
 			(uuid "6155c5fa-b116-444e-9262-8a857cc48bf5")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "A1")
 					(unit 1)
@@ -17052,7 +17052,7 @@
 			(uuid "37116a36-7aa0-426e-84d3-5532fc593813")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR057")
 					(unit 1)
@@ -17123,7 +17123,7 @@
 			(uuid "1196500e-e528-4d70-bea8-ec823974d688")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "U2")
 					(unit 1)
@@ -17168,7 +17168,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 394.97 49.53 0)
 			(effects
 				(font
@@ -17376,7 +17376,7 @@
 			(uuid "f268384b-8b35-4c6c-b0a4-27bebe40423e")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR033")
 					(unit 1)
@@ -17420,7 +17420,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 222.25 113.03 0)
 			(effects
 				(font
@@ -17445,7 +17445,7 @@
 			(uuid "8beb558b-e5c6-4ced-83a8-14e8f297b659")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C9")
 					(unit 1)
@@ -17511,7 +17511,7 @@
 			(uuid "9718e6c8-caa6-45a9-93e2-f91991fa9c0b")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR015")
 					(unit 1)
@@ -17577,7 +17577,7 @@
 			(uuid "a7181803-babb-4af1-b8f3-1ea15d090435")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR063")
 					(unit 1)
@@ -17621,7 +17621,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 250.19 109.22 0)
 			(effects
 				(font
@@ -17714,7 +17714,7 @@
 			(uuid "b695506d-63a4-4661-861a-d88e47953303")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "D2")
 					(unit 1)
@@ -17780,7 +17780,7 @@
 			(uuid "8dba5446-1a4e-4091-8094-6e504794ccf7")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR026")
 					(unit 1)
@@ -17822,7 +17822,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 55.88 109.22 0)
 			(effects
 				(font
@@ -17847,7 +17847,7 @@
 			(uuid "0b96d083-0150-453d-a5cf-c10fb9c84098")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R1")
 					(unit 1)
@@ -17955,7 +17955,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 74.93 25.4 0)
 			(effects
 				(font
@@ -17980,7 +17980,7 @@
 			(uuid "1b6cb700-3860-4294-a35d-294cf1ea597e")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "L1")
 					(unit 1)
@@ -18090,7 +18090,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 59.69 163.83 0)
 			(effects
 				(font
@@ -18115,7 +18115,7 @@
 			(uuid "c8bf97bc-16ee-44a9-9fc4-3708d393602a")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R20")
 					(unit 1)
@@ -18159,7 +18159,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 55.88 111.76 0)
 			(effects
 				(font
@@ -18184,7 +18184,7 @@
 			(uuid "ad6694ac-2b7a-4d60-abc4-3e0480337665")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R2")
 					(unit 1)
@@ -18250,7 +18250,7 @@
 			(uuid "673d1cd5-f4b7-4457-8bc5-e5718e729baf")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR06")
 					(unit 1)
@@ -18293,7 +18293,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 212.09 57.15 0)
 			(effects
 				(font
@@ -18361,7 +18361,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 138.43 55.88 0)
 			(effects
 				(font
@@ -18497,7 +18497,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 196.85 187.96 0)
 			(effects
 				(font
@@ -18522,7 +18522,7 @@
 			(uuid "8e52db25-c0b1-47c8-b356-199bc5455fe4")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C16")
 					(unit 1)
@@ -18566,7 +18566,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 36.83 195.58 0)
 			(effects
 				(font
@@ -18656,7 +18656,7 @@
 			(uuid "d298e0a1-38a1-462d-99f5-9a541af8b525")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR023")
 					(unit 1)
@@ -18722,7 +18722,7 @@
 			(uuid "0370aff4-c9e3-4784-b3f8-ee2649945ecd")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR065")
 					(unit 1)
@@ -18765,7 +18765,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 83.82 85.09 0)
 			(effects
 				(font
@@ -18833,7 +18833,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 156.21 144.78 0)
 			(effects
 				(font
@@ -18858,7 +18858,7 @@
 			(uuid "3753cdef-1cb5-4b04-b1e3-9f3cba438da6")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R5")
 					(unit 1)
@@ -18924,7 +18924,7 @@
 			(uuid "1dec38ce-822e-4e15-ad86-e71637709e4b")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR021")
 					(unit 1)
@@ -18967,7 +18967,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 264.16 156.21 0)
 			(effects
 				(font
@@ -19058,7 +19058,7 @@
 			(uuid "fcec18e3-d7f0-403c-9a74-ec111db1e760")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR056")
 					(unit 1)
@@ -19103,7 +19103,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 356.87 96.52 0)
 			(effects
 				(font
@@ -19128,7 +19128,7 @@
 			(uuid "73b8907d-7cc2-4193-8e6a-e74edd9ec9b3")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J17")
 					(unit 1)
@@ -19173,7 +19173,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 95.25 39.37 0)
 			(effects
 				(font
@@ -19198,7 +19198,7 @@
 			(uuid "2470bcf0-43dd-4cd5-809f-dd2c4c399aa8")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R14")
 					(unit 1)
@@ -19264,7 +19264,7 @@
 			(uuid "d81a2faf-e4fd-4aa8-8012-a6e11c116717")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR017")
 					(unit 1)
@@ -19309,7 +19309,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 185.42 187.96 0)
 			(effects
 				(font
@@ -19334,7 +19334,7 @@
 			(uuid "e3e8edc9-a29c-4b5f-a27a-d8ab77023951")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C15")
 					(unit 1)
@@ -19443,7 +19443,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 271.78 156.21 0)
 			(effects
 				(font
@@ -19543,7 +19543,7 @@
 			(uuid "22cebdb7-3da1-4b89-b9a0-d4151d4b6dbf")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR035")
 					(unit 1)
@@ -19588,7 +19588,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 356.87 124.46 0)
 			(effects
 				(font
@@ -19613,7 +19613,7 @@
 			(uuid "842fe9a3-b5b3-4169-9431-ba8fcbd07bad")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J16")
 					(unit 1)
@@ -19657,7 +19657,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 207.01 113.03 0)
 			(effects
 				(font
@@ -19682,7 +19682,7 @@
 			(uuid "53b075b0-7e68-4b89-9386-0a23fdb533e8")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C7")
 					(unit 1)
@@ -19748,7 +19748,7 @@
 			(uuid "78cbb4b4-375f-4f52-af61-597090139943")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR059")
 					(unit 1)
@@ -19814,7 +19814,7 @@
 			(uuid "7473a136-07e9-492a-9987-4b59e2b1f23a")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR085")
 					(unit 1)
@@ -19925,7 +19925,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 336.55 128.27 0)
 			(effects
 				(font
@@ -19950,7 +19950,7 @@
 			(uuid "68af418e-c06a-4ab6-a4e2-c7dd41d554df")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R7")
 					(unit 1)
@@ -20016,7 +20016,7 @@
 			(uuid "fbdd7932-62c3-47e4-adff-657aac026d41")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR088")
 					(unit 1)
@@ -20104,7 +20104,7 @@
 			(uuid "94c10440-e16c-4000-a16b-bfa3347a33b1")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "U6")
 					(unit 1)
@@ -20170,7 +20170,7 @@
 			(uuid "54fb11c5-843c-4b5d-99ea-e44ef85291cb")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR01")
 					(unit 1)
@@ -20283,7 +20283,7 @@
 			(uuid "5f3f3c0b-2539-4e08-9447-b9c0ed040d4e")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J3")
 					(unit 1)
@@ -20327,7 +20327,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 26.67 162.56 0)
 			(effects
 				(font
@@ -20352,7 +20352,7 @@
 			(uuid "91e07f05-75fe-46cf-8120-7ef1accbfd6f")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R19")
 					(unit 1)
@@ -20396,7 +20396,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 236.22 113.03 0)
 			(effects
 				(font
@@ -20466,7 +20466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 87.63 153.67 0)
 			(effects
 				(font
@@ -20491,7 +20491,7 @@
 			(uuid "067f0e2d-1d9b-4199-b0a6-cac5125b1bf1")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J10")
 					(unit 1)
@@ -20557,7 +20557,7 @@
 			(uuid "e97a5485-1189-40ce-9878-e531873968c0")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR037")
 					(unit 1)
@@ -20688,7 +20688,7 @@
 			(uuid "9cb044ce-023f-4f18-8e2c-4b6feb03ec8b")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR07")
 					(unit 1)
@@ -20732,7 +20732,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 290.83 123.19 0)
 			(effects
 				(font
@@ -20757,7 +20757,7 @@
 			(uuid "893b1729-a2df-4dad-bd6d-dc7c96da272c")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C31")
 					(unit 1)
@@ -20909,7 +20909,7 @@
 			(uuid "c461b299-455e-4cb7-a6a6-4f6fbac11493")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "U3")
 					(unit 1)
@@ -20951,7 +20951,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 171.45 139.7 0)
 			(effects
 				(font
@@ -20976,7 +20976,7 @@
 			(uuid "614b30d1-e1ec-485c-ae66-f386b1d9f6b1")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "SW2")
 					(unit 1)
@@ -21131,7 +21131,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 300.99 163.83 0)
 			(effects
 				(font
@@ -21156,7 +21156,7 @@
 			(uuid "d7088877-24b9-4b5c-a8bc-18f534857aa7")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R12")
 					(unit 1)
@@ -21201,7 +21201,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 177.8 223.52 0)
 			(effects
 				(font
@@ -21232,7 +21232,7 @@
 			(uuid "52870d0e-d3c0-407d-88a4-c22f3d6af434")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J4")
 					(unit 1)
@@ -21275,7 +21275,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 283.21 58.42 0)
 			(effects
 				(font
@@ -21366,7 +21366,7 @@
 			(uuid "fb17a448-3a15-47ab-bfde-83ccb37103fb")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR038")
 					(unit 1)
@@ -21475,7 +21475,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 190.5 181.61 0)
 			(effects
 				(font
@@ -21500,7 +21500,7 @@
 			(uuid "f043d78c-5027-434f-b2cf-3b4cbc4b4e3d")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "Y2")
 					(unit 1)
@@ -21610,7 +21610,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 158.75 218.44 0)
 			(effects
 				(font
@@ -21635,7 +21635,7 @@
 			(uuid "e8906a6a-05e8-48ad-b3e8-f3458b508a7d")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R24")
 					(unit 1)
@@ -21677,7 +21677,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 269.24 106.68 0)
 			(effects
 				(font
@@ -21747,7 +21747,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 130.81 173.99 0)
 			(effects
 				(font
@@ -21772,7 +21772,7 @@
 			(uuid "98e88306-de93-4951-8aab-aa3bb2884577")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C25")
 					(unit 1)
@@ -21817,7 +21817,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 130.81 152.4 0)
 			(effects
 				(font
@@ -21842,7 +21842,7 @@
 			(uuid "edba9f75-4aa0-4ba0-8e1e-e8a0297ad5cb")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J12")
 					(unit 1)
@@ -21887,7 +21887,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 87.63 167.64 0)
 			(effects
 				(font
@@ -21912,7 +21912,7 @@
 			(uuid "9adbbc96-812e-4dea-92dc-7834b3a65bff")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R10")
 					(unit 1)
@@ -22022,7 +22022,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 36.83 205.74 0)
 			(effects
 				(font
@@ -22091,7 +22091,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 58.42 62.23 0)
 			(effects
 				(font
@@ -22116,7 +22116,7 @@
 			(uuid "7c13acf6-290f-43ca-bd57-0445e049b7c5")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C18")
 					(unit 1)
@@ -22182,7 +22182,7 @@
 			(uuid "7467f7d2-fdb0-4c7a-a556-c2257f59a880")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR020")
 					(unit 1)
@@ -22227,7 +22227,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 170.18 218.44 0)
 			(effects
 				(font
@@ -22252,7 +22252,7 @@
 			(uuid "a85595fc-f018-4c44-b627-07cadb0302c8")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R25")
 					(unit 1)
@@ -22383,7 +22383,7 @@
 			(uuid "489e6323-9a16-416e-b623-1b1d879ff094")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR04")
 					(unit 1)
@@ -22426,7 +22426,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 90.17 55.88 0)
 			(effects
 				(font
@@ -22460,7 +22460,7 @@
 			(uuid "9659e926-9f06-449b-8f73-32040110ae00")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "D1")
 					(unit 1)
@@ -22570,7 +22570,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 252.73 46.99 0)
 			(effects
 				(font
@@ -22709,7 +22709,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 208.28 135.89 0)
 			(effects
 				(font
@@ -22734,7 +22734,7 @@
 			(uuid "e654b145-476d-4472-b6e1-41c733bd1762")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R4")
 					(unit 1)
@@ -22991,7 +22991,7 @@
 			(uuid "aa7f93da-8028-46be-85d4-06e6807fbcdc")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "U4")
 					(unit 1)
@@ -23034,7 +23034,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 354.33 59.69 0)
 			(effects
 				(font
@@ -23135,7 +23135,7 @@
 			(uuid "bc1e7c30-479d-473e-aecd-c91b511ab9bf")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "Q1")
 					(unit 1)
@@ -23201,7 +23201,7 @@
 			(uuid "76c3d417-b946-44c6-abdc-5980f21dd25f")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR034")
 					(unit 1)
@@ -23245,7 +23245,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 261.62 48.26 0)
 			(effects
 				(font
@@ -23336,7 +23336,7 @@
 			(uuid "2df46fb5-73ee-417a-846c-1f634b58d0e9")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR011")
 					(unit 1)
@@ -23402,7 +23402,7 @@
 			(uuid "d5200c2f-0122-4ad2-a055-ab47c0dc9193")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR03")
 					(unit 1)
@@ -23534,7 +23534,7 @@
 			(uuid "ee3c2189-05c3-4167-83cd-59d887d827fa")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR027")
 					(unit 1)
@@ -23600,7 +23600,7 @@
 			(uuid "6297e4c6-407f-4e6a-8aed-0b3d6d9beb25")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR040")
 					(unit 1)
@@ -23666,7 +23666,7 @@
 			(uuid "c7519859-262b-4bb2-902a-3f913931c6de")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR066")
 					(unit 1)
@@ -23710,7 +23710,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 186.69 46.99 0)
 			(effects
 				(font
@@ -23801,7 +23801,7 @@
 			(uuid "c66294ec-9a4c-42eb-b38e-2767788872b4")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR028")
 					(unit 1)
@@ -23846,7 +23846,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 323.85 48.26 0)
 			(effects
 				(font
@@ -23943,7 +23943,7 @@
 			(uuid "9a7bab2a-e3e8-4866-b78e-ee5c3a27f7ee")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR058")
 					(unit 1)
@@ -23987,7 +23987,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 31.75 29.21 0)
 			(effects
 				(font
@@ -24012,7 +24012,7 @@
 			(uuid "94c027b9-8cfc-4999-9c2b-f83ed9ad9a4d")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C26")
 					(unit 1)
@@ -24077,7 +24077,7 @@
 			(uuid "2b39c543-29c9-4efe-b368-9fed5bafaf28")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR029")
 					(unit 1)
@@ -24143,7 +24143,7 @@
 			(uuid "f3571b9c-9ab8-464b-ac85-2f13843efd4b")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR064")
 					(unit 1)
@@ -24187,7 +24187,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 86.36 33.02 0)
 			(effects
 				(font
@@ -24212,7 +24212,7 @@
 			(uuid "b1c12fc7-5020-4231-be17-4e0fef9ce885")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C27")
 					(unit 1)
@@ -24278,7 +24278,7 @@
 			(uuid "51c1af4d-3165-4a9c-93ab-cff8c404e0b2")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR087")
 					(unit 1)
@@ -24344,7 +24344,7 @@
 			(uuid "3cb1f307-621a-401f-a217-bb29bdce5873")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR090")
 					(unit 1)
@@ -24411,7 +24411,7 @@
 			(uuid "bb74a531-f31f-42f1-ada4-9fe447878246")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR030")
 					(unit 1)
@@ -24477,7 +24477,7 @@
 			(uuid "05cb9a29-44bc-4ff9-a6df-3da597dc6940")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR031")
 					(unit 1)
@@ -24544,7 +24544,7 @@
 			(uuid "0dde6770-a9b9-4e3f-9d69-acee0e967e79")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "D5")
 					(unit 1)
@@ -24620,7 +24620,7 @@
 			(uuid "be9898d2-9417-4ea1-b9f7-dbc0b27121cc")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "Q2")
 					(unit 1)
@@ -24686,7 +24686,7 @@
 			(uuid "605a47e8-6d6e-4092-acf8-f6a1ac9cf0ad")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR062")
 					(unit 1)
@@ -24730,7 +24730,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 403.86 50.8 0)
 			(effects
 				(font
@@ -24800,7 +24800,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 87.63 175.26 0)
 			(effects
 				(font
@@ -24825,7 +24825,7 @@
 			(uuid "0e7ebf78-8cf1-471f-8498-1752f084a5bb")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C23")
 					(unit 1)
@@ -24867,7 +24867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 64.77 172.72 0)
 			(effects
 				(font
@@ -24892,7 +24892,7 @@
 			(uuid "bdcbe8f3-4178-4b27-a92f-f8925e509876")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C33")
 					(unit 1)
@@ -24936,7 +24936,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 214.63 113.03 0)
 			(effects
 				(font
@@ -24961,7 +24961,7 @@
 			(uuid "a3e09d9e-00fd-4420-b70e-1530c56d8f17")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C8")
 					(unit 1)
@@ -25027,7 +25027,7 @@
 			(uuid "374b7848-e8c1-405b-a1e5-ffb528460085")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR086")
 					(unit 1)
@@ -25138,7 +25138,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 95.25 29.21 0)
 			(effects
 				(font
@@ -25163,7 +25163,7 @@
 			(uuid "219099d7-4ab9-4eb1-8dde-9114c26105ba")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R13")
 					(unit 1)
@@ -25274,7 +25274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 256.54 109.22 0)
 			(effects
 				(font
@@ -25341,7 +25341,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 31.75 171.45 0)
 			(effects
 				(font
@@ -25366,7 +25366,7 @@
 			(uuid "d8d59a53-9165-44d3-a052-ee63751b1367")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C32")
 					(unit 1)
@@ -25411,7 +25411,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 67.31 161.29 0)
 			(effects
 				(font
@@ -25436,7 +25436,7 @@
 			(uuid "db860630-d41a-43cf-a8e6-4d5b495adc59")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J14")
 					(unit 1)
@@ -25481,7 +25481,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 109.22 175.26 0)
 			(effects
 				(font
@@ -25506,7 +25506,7 @@
 			(uuid "a39e29c6-61d8-4b98-a0aa-ae4708989c20")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C24")
 					(unit 1)
@@ -25572,7 +25572,7 @@
 			(uuid "8b5a1a73-52bb-452e-8d8a-bcddc398f3d7")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR08")
 					(unit 1)
@@ -25617,7 +25617,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 306.07 168.91 0)
 			(effects
 				(font
@@ -25820,7 +25820,7 @@
 			(uuid "d7db6a93-40cb-47c1-950c-1ee6ec5b753a")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR010")
 					(unit 1)
@@ -25888,7 +25888,7 @@
 			(uuid "41fb6aca-64f8-4d50-96eb-03d6af792f2f")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "D4")
 					(unit 1)
@@ -25931,7 +25931,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 82.55 55.88 0)
 			(effects
 				(font
@@ -26029,7 +26029,7 @@
 			(uuid "6da79d64-eb32-444d-b759-cb1de62d24fb")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "U1")
 					(unit 1)
@@ -26073,7 +26073,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 20.32 222.25 0)
 			(effects
 				(font
@@ -26116,7 +26116,7 @@
 			(uuid "57d967d3-09b5-4f04-9a0f-2320e6b10ec0")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J2")
 					(unit 1)
@@ -26160,7 +26160,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 229.87 113.03 0)
 			(effects
 				(font
@@ -26185,7 +26185,7 @@
 			(uuid "2cf8d73c-6813-4ba5-a099-80151b779af6")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C10")
 					(unit 1)
@@ -26295,7 +26295,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 107.95 68.58 0)
 			(effects
 				(font
@@ -26320,7 +26320,7 @@
 			(uuid "9cad3c00-18c4-4beb-801a-86dcfa9ce06b")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J9")
 					(unit 1)
@@ -26431,7 +26431,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 336.55 116.84 0)
 			(effects
 				(font
@@ -26456,7 +26456,7 @@
 			(uuid "9d31edc8-19f0-4195-aae6-f55ad0a8e1b3")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "R6")
 					(unit 1)
@@ -26521,7 +26521,7 @@
 			(uuid "73770b7a-4786-4090-a396-a5a9b0f59dea")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR016")
 					(unit 1)
@@ -26586,7 +26586,7 @@
 			(uuid "45652d4d-e93f-4277-a683-f2d947820b14")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "#PWR09")
 					(unit 1)
@@ -26630,7 +26630,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 58.42 83.82 0)
 			(effects
 				(font
@@ -26655,7 +26655,7 @@
 			(uuid "39dd0264-6fb4-46bd-9677-44c33ff44d5f")
 		)
 		(instances
-			(project ""
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "C5")
 					(unit 1)
@@ -26700,7 +26700,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 314.96 147.32 0)
 			(effects
 				(font
@@ -26725,7 +26725,7 @@
 			(uuid "14e389f6-68af-4793-b6d7-47ae8731ebc0")
 		)
 		(instances
-			(project "3d_mainboard"
+			(project "mainboard"
 				(path "/ed8b9056-39bb-4dbb-972b-1ad476a7773b"
 					(reference "J15")
 					(unit 1)
@@ -26834,7 +26834,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 91.44 85.09 0)
 			(effects
 				(font
